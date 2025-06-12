@@ -12,6 +12,7 @@
   - Goal nets
   - Glass smoothness
   - Skybox
+- Maybe multiple options selected in categories, allowing randomly choosing between options
 - Reload packs, textures, and profiles from in game for rapid iteration on textures
 
 ## Future
