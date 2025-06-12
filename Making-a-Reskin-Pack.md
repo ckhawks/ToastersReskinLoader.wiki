@@ -74,7 +74,7 @@ Afterwards, you can open `SteamWorkshopUploader.exe`. Enter a name for your work
 - Copy your files from inside your `steamapps/common/Puck/reskinpacks/YourReskinPack` folder to the `SteamWorkshopUploader/WorkshopContent/YourReskinPack` folder, such that your `reskinpack.json` file is at `SteamWorkshopUploader/WorkshopContent/YourReskinPack/reskinpack.json`, with your desired textures in their designated locations relative to the `reskinpack.json` file.
 - You can place your thumbnail for your Workshop upload at `SteamWorkshopUploader/WorkshopContent/YourReskinPack-Thumbnail.png`. Then, for "Preview image filename", write `YourReskinPack-Thumbnail.png`.
 - Write your title and description. I recommend writing the description in a separate Notepad document, as this application likes to clear your input fields for some reason. You can use [BBCode tags](https://www.bbcode.org/reference.php) to format your description.
-- For tags, enter the following `B202, Resource Pack, Client-sided`. Change the build number to whatever version the game is currently.
+- For tags, enter the following `Resource Pack, Client-sided, B202`. Change the build number to whatever version the game is currently.
 - Select Public for visiblity.
 - Write a change note, such as "Initial workshop upload!"
 - Click Submit.
