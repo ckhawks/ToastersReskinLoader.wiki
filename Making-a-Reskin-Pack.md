@@ -3,7 +3,7 @@
 2. Create a new file in this folder called `reskinpack.json`.
 3. Place the textures you want to include with your pack inside this folder, organized however makes the most sense to you.
 4. Open the `reskinpack.json` file in a plain-text editor, such as VS Code or Notepad++. Do not use Wordpad or Word.
-5. Copy and paste the following template:
+5. Copy the following template and paste it into this file:
 ```json
 {
   "name": "Stellaric's Reskins",
