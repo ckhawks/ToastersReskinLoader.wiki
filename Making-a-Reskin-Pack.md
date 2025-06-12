@@ -15,7 +15,17 @@
       "type": "stick_attacker",
       "name": "Marbled Red, Modified",
       "path": "textures/sticks/attacker/marbled-red.png"
-    }
+    },
+    {
+      "type": "rink_ice",
+      "name": "Cool ice",
+      "path": "textures/rink_ice/cool-ice.png"
+    },
+    {
+      "type": "jersey_torso",
+      "name": "Awesome Red Jersey"
+      "path": "textures/jerseys/red-awesome-jersey-torso.png"
+    },
   ]
 }
 ```
@@ -25,4 +35,31 @@
    - The `unique-id` should not have any spaces or non-standard characters (only alphanumeric and dashes or underscores).
    - You may modify `version` as you update your pack, but it is not currently used by Toaster's Reskin Loader.
    - Do not modify `pack-format`; this is used internally by Toaster's Reskin Loader.
-7. 
+7. At this point, you are ready to start filling out the reskins section.
+
+# Defining Reskins
+Every reskin (each different texture) requires its own entry in the `reskinpack.json` file.
+- The `type` field is used to define what reskin category the texture is targeting. The options are:
+   - `stick_attacker` - Attacker stick textures
+   - `stick_goalie` - Goalie stick textures
+   - `rink_ice` - Ice texture
+   - `net` - Goal net texture
+   - `puck` - Puck texture
+   - `jersey_torso` - Jersey torso texture
+   - `jersey_groin` - Jersey groin texture
+- The `name` field defines what the reskin will visually be displayed as within Toaster's Reskin Loader. _This name ideally should not be modified after your pack as been released, as the user profile looks for reskins by this name when loading._
+- The `path` field defines where the texture image is located, relative to the root folder containing the `reskinpack.json` file. _The path should **NOT** start with a slash, and the path should end with your file's name (marbled-red.png, in the above sample)._
+
+![image](https://github.com/user-attachments/assets/b924ffb5-4de8-4bc6-85ae-9ce9881d7977)
+
+At this point, you can begin to define your own reskin entries within your `reskinpack.json`. Make sure to be particular when it comes to the details.
+
+Once you have finished adding reskin entries, you can validate your file using a website like [JSON Validator](https://jsonformatter.curiousconcept.com/). This will show you if there are errors in your formatting.
+
+# Working on your pack further
+- Toaster's Reskin Loader **allows reloading while the game is open**. If you modify your `reskinpack.json` file, or modify a texture that is included in your pack, it will be reloaded, and live update in the menu or in game. This can be especially useful for quickly iterating on ice, puck, or stick textures, for example.
+
+# Publishing
+Once you have all of your reskin entries defined and everything is formatted as you would like it to be, you can export your pack to the Steam Workshop.
+
+While a little finnicky, I have used [Steam Workshop Uploader](https://github.com/nihilocrat/SteamWorkshopUploader). After downloading, you have to edit `steam_appid.txt` to match your Puck's app ID, which is `2994020`.
