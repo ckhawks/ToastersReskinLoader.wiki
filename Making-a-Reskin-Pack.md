@@ -79,6 +79,7 @@ Afterwards, you can open `SteamWorkshopUploader.exe`. Enter a name for your work
 Almost there! There's one more step that will make it easier for people interested in your reskin pack to use it.
 
 On your item's Steam Workshop page, within the Owner Controls click on "Add/Remove Required Items".
+
 ![image](https://github.com/user-attachments/assets/cd411ba6-6796-4748-9f45-a744199e054b)
 
 Switch the tab to Subscribed Items, find Toaster's Reskin Loader, and add it as a required dependency. This will prompt users who subscribe to your Workshop item to also subscribe to Toaster's Reskin Loader so that they can actually use your reskin pack.
