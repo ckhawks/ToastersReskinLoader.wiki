@@ -30,5 +30,5 @@
 - Server side syncing is a far future _maybe_
 
 ## Known Issues
-- Personal stick skin does not show on yourself in replays
+- Personal stick skin and jerseys do not show in replays
 - Using the menu in the changing room does not bring focus to the player/stick properly (at all, currently)
