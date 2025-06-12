@@ -1,5 +1,5 @@
 # Making a Reskin Pack
-1. Create a folder at `Puck/reskinpacks/YourReskinPack`.
+1. Create a folder at `steamapps/common/Puck/reskinpacks/YourReskinPack`.
 2. Create a new file in this folder called `reskinpack.json`.
 3. Place the textures you want to include with your pack inside this folder, organized however makes the most sense to you.
 4. Open the `reskinpack.json` file in a plain-text editor, such as VS Code or Notepad++. Do not use Wordpad or Word.
@@ -62,4 +62,18 @@ Once you have finished adding reskin entries, you can validate your file using a
 # Publishing
 Once you have all of your reskin entries defined and everything is formatted as you would like it to be, you can export your pack to the Steam Workshop.
 
-While a little finnicky, I have used [Steam Workshop Uploader](https://github.com/nihilocrat/SteamWorkshopUploader). After downloading, you have to edit `steam_appid.txt` to match your Puck's app ID, which is `2994020`.
+While a little finnicky, I have used [Steam Workshop Uploader](https://github.com/nihilocrat/SteamWorkshopUploader). After downloading and extracting to your desired location, you have to edit `steam_appid.txt` to match your Puck's app ID, which is `2994020`.
+
+Afterwards, you can open `SteamWorkshopUploader.exe`. Enter a name for your workshop item in the bottom left (this name is only for your purposes), and click "Create Item".
+
+![image](https://github.com/user-attachments/assets/d7666b45-910f-4ca1-aa27-2560680bf33b)
+
+- Copy your files from inside your `steamapps/common/Puck/reskinpacks/YourReskinPack` folder to the `SteamWorkshopUploader/WorkshopContent/YourReskinPack` folder, such that your `reskinpack.json` file is at `SteamWorkshopUploader/WorkshopContent/YourReskinPack/reskinpack.json`, with your desired textures in their designated locations relative to the `reskinpack.json` file.
+- You can place your thumbnail for your Workshop upload at `SteamWorkshopUploader/WorkshopContent/YourReskinPack-Thumbnail.png`. Then, for "Preview image filename", write `YourReskinPack-Thumbnail.png`.
+- Write your title and description. I recommend writing the description in a separate Notepad document, as this application likes to clear your input fields for some reason. You can use [BBCode tags](https://www.bbcode.org/reference.php) to format your description.
+- For tags, enter the following `B202, Resource Pack, Client-sided`. Change the build number to whatever version the game is currently.
+- Select Public for visiblity.
+- Write a change note, such as "Initial workshop upload!"
+- Click Submit.
+
+Congratulations! You've successfully 
