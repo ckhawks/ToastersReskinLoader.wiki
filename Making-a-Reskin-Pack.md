@@ -57,7 +57,7 @@ At this point, you can begin to define your own reskin entries within your `resk
 Once you have finished adding reskin entries, you can validate your file using a website like [JSON Validator](https://jsonformatter.curiousconcept.com/). This will show you if there are errors in your formatting.
 
 # Working on your pack further
-- Toaster's Reskin Loader **allows reloading while the game is open**. If you modify your `reskinpack.json` file, or modify a texture that is included in your pack, it will be reloaded, and live update in the menu or in game. This can be especially useful for quickly iterating on ice, puck, or stick textures, for example.
+- Toaster's Reskin Loader **allows reloading while the game is open**. If you modify your `reskinpack.json` file, or modify a texture that is included in your pack, it will be reloaded when you click the "Reload" button within Toaster's Reskin Loader, and live update in the menu or in game. This can be especially useful for quickly iterating on ice, puck, or stick textures, for example.
 
 # Publishing
 Once you have all of your reskin entries defined and everything is formatted as you would like it to be, you can export your pack to the Steam Workshop.
