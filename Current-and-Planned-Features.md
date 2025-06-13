@@ -20,6 +20,7 @@
 - Add border/outline/differentiation on dropdown menus so they're more readable on the background
 - Error detection when a workshop pack is missing for the current reskin profile
 - Saving and loading multiple profiles
+- Per-pack reskin listing
 - Jersey previews on changing room player
 - Add reskin / customization for the following things:
   - Stick tapes
