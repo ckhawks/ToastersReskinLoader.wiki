@@ -3,6 +3,7 @@
 - Saving and loading selected reskins into a profile
 - Also allows users to toggle crowd, scoreboard, glass, and hanger visibility
 - Reload packs, textures, and profiles from in game for rapid iteration on textures
+- Jersey previews on changing room player
 - Allows reskinning or customizing:
   - Sticks, attacker and goalie
   - Jerseys
