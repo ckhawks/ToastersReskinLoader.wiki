@@ -38,3 +38,4 @@
 - Using the menu in the changing room does not bring focus to the player properly (at all, currently)
 - Mod does not fully disable when disabling (menu button stays)
 - Opening the Toaster's Quick Chat Plus menu will make the Reskin Manager menu small 
+- Sometimes players get wrong colored default jersey
