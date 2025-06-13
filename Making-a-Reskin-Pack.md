@@ -52,7 +52,7 @@ Every reskin (each different texture) requires its own entry in the `reskinpack.
 
 ![image](https://github.com/user-attachments/assets/b924ffb5-4de8-4bc6-85ae-9ce9881d7977)
 
-At this point, you can begin to define your own reskin entries within your `reskinpack.json`. Make sure to be particular when it comes to the details.
+At this point, you can begin to define your own reskin entries within your `reskinpack.json`. _**Make sure to be VERY particular when it comes to the details.**_ It will not work at all if you miss a comma or a bracket or misspell something or any errors like that.
 
 Once you have finished adding reskin entries, you can validate your file using a website like [JSON Validator](https://jsonformatter.curiousconcept.com/). This will show you if there are errors in your formatting.
 
