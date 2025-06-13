@@ -38,3 +38,4 @@
 - Personal stick skin and jerseys do not show in replays
 - Using the menu in the changing room does not bring focus to the player/stick properly (at all, currently)
 - Mod does not fully disable when disabling (menu button stays)
+- Opening the Toaster's Quick Chat Plus menu will make the Reskin Manager menu small 
