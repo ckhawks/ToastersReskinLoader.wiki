@@ -1,3 +1,5 @@
+This is a guide that documents templates, original textures, and guides/pro-tips for reskinning various parts of Puck. This is mostly intended to help people who are going to use TRL to reskin their game, but has a few tips for advanced stuff using UABEA.
+
 # Sticks
 ## Attacker Stick
 2048W x 2048H pixels
@@ -9,6 +11,8 @@
 
 ![stick_goalie_uv](https://github.com/user-attachments/assets/2cb3f950-a24f-4e9f-880e-4ff804c7da70)
 
+### Advanced
+If you want to do holographic stuff, you would have to use UABEA still; this cannot be done in TRL yet.
 ***
 
 # Jerseys
