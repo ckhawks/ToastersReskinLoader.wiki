@@ -39,6 +39,8 @@ Groin texture by YODEADGUY
 # Pucks
 512W x 512H pixels
 
+[Puck original textures](https://github.com/ckhawks/PuckAssets/tree/main/puck)
+
 ![puck_uv](https://github.com/user-attachments/assets/6ca92554-4a1e-4a99-998b-18430126fc36)
 
 ***
