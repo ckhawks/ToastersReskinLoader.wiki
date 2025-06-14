@@ -30,6 +30,8 @@ If you want to do holographic stuff, you would have to use UABEA still; this can
 # Ice
 8192W x 4096H pixels
 
+![hockey_rink](https://github.com/user-attachments/assets/1347e1ac-5b41-4e96-a2cc-59a90473b211)
+
 ***
 # Stick Tape
 Currently there are 
