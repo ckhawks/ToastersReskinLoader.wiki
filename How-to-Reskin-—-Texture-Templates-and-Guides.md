@@ -1,7 +1,7 @@
 This is a guide that documents templates, original textures, and guides/pro-tips for reskinning various parts of Puck. This is mostly intended to help people who are going to use TRL to reskin their game, but has a few tips for advanced stuff using UABEA.
 
 # Sticks
-[Puck stick textures](https://github.com/ckhawks/PuckAssets/tree/main/jerseys)
+[Puck stick textures](https://github.com/ckhawks/PuckAssets/tree/main/sticks)
 ## Attacker Stick
 2048W x 2048H pixels
 
