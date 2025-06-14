@@ -25,6 +25,7 @@
 - Add reskin / customization for the following things:
   - Spectator jerseys
   - Stick tapes
+  - Jersey text color (per team)
   - Garage door
   - Hanger roof
   - Goal frame colors
