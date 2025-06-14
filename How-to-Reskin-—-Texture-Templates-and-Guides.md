@@ -19,11 +19,18 @@ If you want to do holographic stuff, you would have to use UABEA still; this can
 # Jerseys
 ## Torso
 
+![torso_uv](https://github.com/user-attachments/assets/edd473e3-194b-4323-bb26-1d57951b21dd)
+
 Torso jersey template by literallyruben
 ![jersey_torso_whalers_8](https://github.com/user-attachments/assets/b7542460-7bbf-490f-b1ca-0cf311c393cc)
 
 
 ## Groin
+
+![groin_uv](https://github.com/user-attachments/assets/80837e07-b6a0-4d53-b889-96b5719f15fb)
+Groin texture by YODEADGUY
+![Bruins-Home-groin](https://github.com/user-attachments/assets/bf901311-6693-4a99-ae61-401653efdffc)
+
 
 ***
 # Pucks
