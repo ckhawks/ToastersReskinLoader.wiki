@@ -1,0 +1,31 @@
+# Sticks
+## Attacker Stick
+2048W x 2048H pixels
+
+![stick_attacker_uv](https://github.com/user-attachments/assets/77d00a00-7b61-4d65-9e1b-a7cdae5874d5)
+
+## Goalie Stick
+2048W x 2048H pixels
+
+![stick_goalie_uv](https://github.com/user-attachments/assets/2cb3f950-a24f-4e9f-880e-4ff804c7da70)
+
+***
+
+# Jerseys
+## Torso
+
+## Groin
+
+***
+# Pucks
+512x512 pixels
+
+![puck_uv](https://github.com/user-attachments/assets/6ca92554-4a1e-4a99-998b-18430126fc36)
+
+***
+# Ice
+8192W x 4096H pixels
+
+***
+# Stick Tape
+Currently there are 
