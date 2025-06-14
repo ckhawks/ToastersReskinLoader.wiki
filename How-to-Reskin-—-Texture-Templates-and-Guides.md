@@ -19,6 +19,11 @@ If you want to do holographic stuff, you would have to use UABEA still; this can
 # Jerseys
 ## Torso
 
+Torso jersey template by literallyruben
+![jersey_torso_whalers_8](https://github.com/user-attachments/assets/b7542460-7bbf-490f-b1ca-0cf311c393cc)
+![erepublic brightspotcdn](https://github.com/user-attachments/assets/2ee1eeab-6282-4422-a0cf-7b0dfd697e34)
+
+
 ## Groin
 
 ***
@@ -35,4 +40,4 @@ If you want to do holographic stuff, you would have to use UABEA still; this can
 
 ***
 # Stick Tape
-Currently there are 
+Currently there are only materials that define the tapes colors. [Puck's tape textures](https://github.com/ckhawks/PuckAssets/tree/main/tape)
