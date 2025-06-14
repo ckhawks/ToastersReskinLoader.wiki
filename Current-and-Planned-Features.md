@@ -15,7 +15,7 @@
   - Glass smoothness
   - Skybox
 
-## Future
+## Wishlist
 - Tooltips on hover, explaining what certain elements are
 - Add border/outline/differentiation on dropdown menus so they're more readable on the background
 - Error detection when a workshop pack is missing for the current reskin profile
@@ -23,6 +23,7 @@
 - Per-pack reskin listing
 - Jersey previews on changing room player
 - Add reskin / customization for the following things:
+  - Spectator jerseys
   - Stick tapes
   - Garage door
   - Hanger roof
@@ -31,6 +32,7 @@
   - Goalie helmets color + texture
   - Full arena swaps
   - Minimap
+  - Glass color
 - Maybe multiple options selected in categories, allowing randomly choosing between options
 - Server side syncing is a far future _maybe_
 
