@@ -23,9 +23,9 @@
     },
     {
       "type": "jersey_torso",
-      "name": "Awesome Red Jersey"
+      "name": "Awesome Red Jersey",
       "path": "textures/jerseys/red-awesome-jersey-torso.png"
-    },
+    }
   ]
 }
 ```
