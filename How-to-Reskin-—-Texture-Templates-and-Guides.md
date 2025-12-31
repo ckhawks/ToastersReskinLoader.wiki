@@ -52,3 +52,7 @@ Groin texture by YODEADGUY
 ***
 # Stick Tape
 Currently there are only materials that define the tapes colors. [Puck's tape textures](https://github.com/ckhawks/PuckAssets/tree/main/tape)
+***
+# Leg Pads
+1024W x 1024H pixels
+<img width="1024" height="1024" alt="leg_pad_uv" src="https://github.com/user-attachments/assets/109b831f-2b3b-4936-a6d8-d61ead853e35" />
