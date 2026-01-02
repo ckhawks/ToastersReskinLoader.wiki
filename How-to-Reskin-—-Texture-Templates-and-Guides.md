@@ -36,6 +36,13 @@ Groin texture by YODEADGUY
 
 
 ***
+## Helmet and Goalie Neck Shield
+<img width="1024" height="1024" alt="helmet_uv" src="https://github.com/user-attachments/assets/b076d840-0ffa-4e27-89bc-eb29fe224a35" />
+<img width="1024" height="1024" alt="shield_uv" src="https://github.com/user-attachments/assets/8d925f5c-b858-47b3-926c-ef715acafbad" />
+The neck shield UV map is terrible. It also has some spots in the bottom left corner of the texture.
+
+
+***
 # Pucks
 512W x 512H pixels
 
