@@ -59,13 +59,13 @@ The neck shield UV map is terrible. It also has some spots in the bottom left co
 ***
 # Stick Tape
 You can now customize tapes in TRL. For the best textures, use [Puck's tape textures](https://github.com/ckhawks/PuckAssets/tree/main/tape) (especially the blade_mask, blade_height, and shaft_height) to remove some of the texture to create transparent areas and add the tape-effect (use the Overlay blend mode on the height maps).
-## Attacker Blade
+## Attacker Blade  
 <img width="1024" height="1024" alt="attacker_blade" src="https://github.com/user-attachments/assets/1e3311d6-6e83-42d8-9439-a91186a1e166" />
-## Attacker Shaft
+## Attacker Shaft  
 <img width="1024" height="1024" alt="attacker_shaft" src="https://github.com/user-attachments/assets/1199f38a-3794-4301-aa02-a011738dacea" />
-## Goalie Blade
+## Goalie Blade  
 <img width="1024" height="1024" alt="goalie_blade" src="https://github.com/user-attachments/assets/79ad9208-a7ef-44cf-9892-525522ddbb2c" />
-## Goalie Shaft
+## Goalie Shaft  
 <img width="1024" height="1024" alt="goalie_shaft" src="https://github.com/user-attachments/assets/34973a48-19aa-4029-8132-8ae53a50e289" />
 
 ***
