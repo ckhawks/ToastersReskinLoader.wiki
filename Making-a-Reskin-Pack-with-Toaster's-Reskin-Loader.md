@@ -48,6 +48,12 @@ Every reskin (each different texture) requires its own entry in the `reskinpack.
    - `jersey_torso` - Jersey torso texture
    - `jersey_groin` - Jersey groin texture
    - `legpad` - Goalie leg pads
+   - `helmet` - Skater and goalie helmet (shared)
+   - `goalie_mask` - Goalie lower neck shield
+   - `tape_attacker_blade` - Tape, skater blade
+   - `tape_attacker_shaft` - Tape, skater shaft
+   - `tape_goalie_blade` - Tape, goalie blade
+   - `tape_goalie_shaft` - Tape, goalie shaft
 - The `name` field defines what the reskin will visually be displayed as within Toaster's Reskin Loader. _This name ideally should not be modified after your pack as been released, as the user profile looks for reskins by this name when loading._
 - The `path` field defines where the texture image is located, relative to the root folder containing the `reskinpack.json` file. _The path should **NOT** start with a slash, and the path should end with your file's name (marbled-red.png, in the above sample)._
 
