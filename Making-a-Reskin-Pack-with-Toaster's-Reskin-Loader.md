@@ -1,4 +1,4 @@
-**READ THIS**: There is now an easier way to create reskin packs for Toaster's Reskin Loader. Check out the [Reskin Pack Workshop](https://github.com/ckhawks/ReskinPackWorkshop) tool.
+**READ THIS**: There is now an **easier way** to create reskin packs for Toaster's Reskin Loader. Check out the [Reskin Pack Workshop](https://github.com/ckhawks/ReskinPackWorkshop) tool.
 
 # Making a Reskin Pack
 1. Create a folder at `steamapps/common/Puck/reskinpacks/YourReskinPack`.
