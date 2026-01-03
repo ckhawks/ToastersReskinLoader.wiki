@@ -1,4 +1,7 @@
 # Making a Reskin Pack
+**READ THIS**: There is now an easier way to create reskin packs for Toaster's Reskin Loader. Check out the [Reskin Pack Workshop](https://github.com/ckhawks/ReskinPackWorkshop) tool.
+
+
 1. Create a folder at `steamapps/common/Puck/reskinpacks/YourReskinPack`.
 2. Create a new file in this folder called `reskinpack.json`.
 3. Place the textures you want to include with your pack inside this folder, organized however makes the most sense to you.
