@@ -8,7 +8,9 @@ Navigate to the [Reskin Pack Workshop](https://github.com/ckhawks/ReskinPackWork
 Look for the releases on the right side:  
 <img width="292" height="121" alt="image" src="https://github.com/user-attachments/assets/0eeb56cc-6ae5-4369-9ff7-7b882398f0c2" />  
 Then find the most recent one, and download the .exe:  
-<img width="1240" height="1117" alt="download-" src="https://github.com/user-attachments/assets/7537c8ff-22c1-4c8e-a4bd-f165cbcfb19a" />
+<img width="1240" height="1117" alt="download-" src="https://github.com/user-attachments/assets/7537c8ff-22c1-4c8e-a4bd-f165cbcfb19a" />  
+
+Run the .exe to run Reskin Pack Workshop.
 
 
 # The Manual Way: Making a Reskin Pack
