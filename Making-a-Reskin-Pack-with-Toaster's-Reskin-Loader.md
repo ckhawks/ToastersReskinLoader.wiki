@@ -88,6 +88,7 @@ Once you have all of your reskin entries defined and everything is formatted as 
 
 ---
 
+## Old Way
 While a little finnicky, I have used [Steam Workshop Uploader](https://github.com/nihilocrat/SteamWorkshopUploader). After downloading and extracting to your desired location, you have to edit `steam_appid.txt` to match your Puck's app ID, which is `2994020`.
 
 ![image](https://github.com/user-attachments/assets/9f675a73-f263-4e07-a0c8-a4db741b8e42)
