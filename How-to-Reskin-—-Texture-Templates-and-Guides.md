@@ -58,19 +58,18 @@ The neck shield UV map is terrible. It also has some spots in the bottom left co
 
 ***
 # Stick Tape
-You can now customize tapes in TRL. For the best textures, use [Puck's tape textures](https://github.com/ckhawks/PuckAssets/tree/main/tape) (especially the blade_mask, blade_height, and shaft_height) to remove some of the texture to create transparent areas and add the tape-effect (use the Overlay blend mode on the height maps).
+As of Puck B1676, the game winds stick tape around the stick in code, so tape reskins work differently. The old per-part tape reskins (`tape_attacker_blade`, `tape_attacker_shaft`, `tape_goalie_blade`, `tape_goalie_shaft`) are no longer supported, and TRL skips them when it loads your packs.
 
-## Attacker Blade  
-<img width="1024" height="1024" alt="attacker_blade" src="https://github.com/user-attachments/assets/1e3311d6-6e83-42d8-9439-a91186a1e166" />
+A tape reskin now uses the `tape` type. It is one square image, printed on the tape like a pattern on a roll:
+- One image = one tape width (8.6 cm). It repeats along the whole length of the tape.
+- The left and right edges meet, so make the image tile left to right.
+- The top and bottom edges are the edges of the tape.
+- On the spiral, each lap covers the top 35% of the lap before it. Keep important art in the bottom 65%; the top only shows on the end wraps and the last lap.
+- Square PNG, 512W x 512H up to 2048W x 2048H pixels. Colours show as drawn.
 
-## Attacker Shaft  
-<img width="1024" height="1024" alt="attacker_shaft" src="https://github.com/user-attachments/assets/1199f38a-3794-4301-aa02-a011738dacea" />
+One `tape` reskin can be picked for any tape slot in TRL: skater or goalie, blade or shaft, either team. TRL keeps the stick's normal tape shape (the spiral, the knob and the end wraps) and only changes what is printed on it. Players need to own at least one tape in Puck to use TRL tapes.
 
-## Goalie Blade  
-<img width="1024" height="1024" alt="goalie_blade" src="https://github.com/user-attachments/assets/79ad9208-a7ef-44cf-9892-525522ddbb2c" />
-
-## Goalie Shaft  
-<img width="1024" height="1024" alt="goalie_shaft" src="https://github.com/user-attachments/assets/34973a48-19aa-4029-8132-8ae53a50e289" />
+![tape_template](https://raw.githubusercontent.com/wiki/ckhawks/ToastersReskinLoader/tape_template.png)
 
 
 ***

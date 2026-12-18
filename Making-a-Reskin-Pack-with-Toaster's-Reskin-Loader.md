@@ -65,10 +65,8 @@ Every reskin (each different texture) requires its own entry in the `reskinpack.
    - `legpad` - Goalie leg pads
    - `helmet` - Skater and goalie helmet (shared)
    - `goalie_mask` - Goalie lower neck shield
-   - `tape_attacker_blade` - Tape, skater blade
-   - `tape_attacker_shaft` - Tape, skater shaft
-   - `tape_goalie_blade` - Tape, goalie blade
-   - `tape_goalie_shaft` - Tape, goalie shaft
+   - `tape` - Stick tape (any stick, blade or shaft). See the [tape guide](How-to-Reskin-—-Texture-Templates-and-Guides#stick-tape).
+   - _The old `tape_attacker_blade`, `tape_attacker_shaft`, `tape_goalie_blade` and `tape_goalie_shaft` types stopped working in Puck B1676, when the game started winding tape in code. TRL skips them._
 - The `name` field defines what the reskin will visually be displayed as within Toaster's Reskin Loader. _This name ideally should not be modified after your pack as been released, as the user profile looks for reskins by this name when loading._
 - The `path` field defines where the texture image is located, relative to the root folder containing the `reskinpack.json` file. _The path should **NOT** start with a slash, and the path should end with your file's name (marbled-red.png, in the above sample)._
 
